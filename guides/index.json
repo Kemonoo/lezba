@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "books": [
+    {
+      "id": "devin",
+      "name": "Devín",
+      "parent": "country-sk",
+      "credit": "Devín sprievodca (2020)",
+      "boulders": [
+        {"id": "castle", "name": "Devín castle boulder", "guide": "devin/guide.json"},
+        {"id": "vyhliadka", "name": "Vyhliadka", "guide": "vyhliadka/guide.json"}
+      ]
+    }
+  ]
+}
